@@ -76,7 +76,7 @@ def main() -> int:
             # (AI 기록은 180일 동안 남아 있어서, 이 기간의 일정은 기록과 비교할 수 있어요)
             if announcements.CACHE_PATH.exists():
                 recent = (dt.datetime.now(KST) - dt.timedelta(days=60), dt.datetime(9999, 1, 1, tzinfo=KST))
-                windows["mnet-notice"] = windows["yt-post"] = recent
+                windows["mnet-notice"] = windows["yt-post"] = windows["x-post"] = recent
         except Exception:
             log.exception("공지·게시물 AI 읽기에 실패했어요")
             failed = True

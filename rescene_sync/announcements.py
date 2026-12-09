@@ -27,7 +27,7 @@ MAX_AI_CALLS = 15         # 한 번 실행에 AI 호출 최대 횟수 (나머지
 AI_TIME_BUDGET = 8 * 60   # 한 번 실행에 AI 읽기에 쓰는 최대 시간(초)
 FORGET_AFTER_DAYS = 180   # 이보다 오래된 글의 기록은 지워요 (캘린더의 지난 일정은 그대로 남아요)
 DEFAULT_DURATION = dt.timedelta(hours=1)
-LABEL = {"mnet-notice": "[공지]", "yt-post": "[유튜브 공지]"}
+LABEL = {"mnet-notice": "[공지]", "yt-post": "[유튜브 공지]", "x-post": "[X 공지]"}
 
 _DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _TIME = re.compile(r"^([01]?\d|2[0-3]):[0-5]\d$")
@@ -116,12 +116,19 @@ def fetch(api_key: str, known: list[Event]) -> tuple[list[Event], bool]:
     problem = False
 
     found: list[posts.Post] = []
-    for name, getter in (("Mnet Plus 공지", posts.mnet_notices), ("유튜브 게시물", posts.youtube_posts)):
+    for name, getter in (("Mnet Plus 공지", posts.mnet_notices), ("공식 X 글", posts.x_posts),
+                         ("유튜브 게시물", posts.youtube_posts)):
         try:
             found.extend(getter(since))
         except Exception:
             log.exception("%s을 가져오지 못했어요", name)
             problem = True
+
+    # 같은 공지가 Mnet Plus·X·유튜브에 함께 올라오는 일이 많아서,
+    # 다른 글에서 이미 뽑은 일정도 AI에게 '이미 있는 일정'으로 알려줘요
+    def already_found(skip_key: str) -> list[Event]:
+        return [e for k, v in cache.items() if k != skip_key
+                for raw in v.get("events", []) if (e := _to_event(v, raw))]
 
     calls = ai_errors = 0
     t0 = time.monotonic()
@@ -137,7 +144,8 @@ def fetch(api_key: str, known: list[Event]) -> tuple[list[Event], bool]:
         calls += 1
         published = entry["published"] if entry else post.published.date().isoformat()
         try:
-            raw = ai.extract(post, _known_lines(known, post.published.date()), api_key, now.date())
+            lines = _known_lines(known + already_found(post.key), post.published.date())
+            raw = ai.extract(post, lines, api_key, now.date())
         except ai.AIError as e:
             log.warning("AI가 '%s' 글을 읽지 못했어요: %s", post.title[:40], e)
             ai_errors += 1
