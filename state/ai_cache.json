@@ -547,6 +547,36 @@
   "version": "2888d3b72c147dce",
   "where": "리센느 공식 X"
  },
+ "x-post:2132007050091872480": {
+  "checked": "2026-12-13",
+  "events": [
+   {
+    "date": "2026-12-14",
+    "time": null,
+    "title": "MY FIRST MAMA 에피소드 공개"
+   }
+  ],
+  "id": "2132007050091872480",
+  "prompt": 2,
+  "published": "2026-12-13",
+  "source": "x-post",
+  "title": "RT @mnetplus: [#MYFIRSTMAMA] #RESCENE Episode Premiere D-1❣️",
+  "url": "https://x.com/RESCENEofficial/status/2132007050091872480",
+  "version": "bdf61f0202d10f97",
+  "where": "리센느 공식 X"
+ },
+ "x-post:2132008079617298452": {
+  "checked": "2026-12-13",
+  "events": [],
+  "id": "2132008079617298452",
+  "prompt": 2,
+  "published": "2026-12-13",
+  "source": "x-post",
+  "title": "Which one",
+  "url": "https://x.com/RESCENEofficial/status/2132008079617298452",
+  "version": "9cfa0d9b06b06fee",
+  "where": "리센느 공식 X"
+ },
  "yt-post:Ugkx1Ll13IBgU1niOUZzhcE7fiMEcvoG5fWn": {
   "checked": "2026-11-21",
   "events": [],
