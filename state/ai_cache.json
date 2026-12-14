@@ -613,6 +613,29 @@
   "version": "9205384f868d3ddf",
   "where": "리센느 공식 X"
  },
+ "x-post:2132355082155143553": {
+  "checked": "2026-12-14",
+  "events": [
+   {
+    "date": "2027-01-31",
+    "time": "18:00",
+    "title": "팬사인회"
+   },
+   {
+    "date": "2026-12-16",
+    "time": "23:59",
+    "title": "팬사인회 응모 마감"
+   }
+  ],
+  "id": "2132355082155143553",
+  "prompt": 2,
+  "published": "2026-12-14",
+  "source": "x-post",
+  "title": "RT @m_MUSICNDRAMA: [📢] #리센느 #RESCENE",
+  "url": "https://x.com/RESCENEofficial/status/2132355082155143553",
+  "version": "f515fc0adc0b5474",
+  "where": "리센느 공식 X"
+ },
  "yt-post:Ugkx1Ll13IBgU1niOUZzhcE7fiMEcvoG5fWn": {
   "checked": "2026-11-21",
   "events": [],
