@@ -684,6 +684,29 @@
   "version": "776176e6a374db86",
   "where": "리센느 공식 X"
  },
+ "x-post:2132672547531702293": {
+  "checked": "2026-12-15",
+  "events": [
+   {
+    "date": "2026-12-15",
+    "time": "12:00",
+    "title": "COLLABORATION OFFICIAL MD 온라인 판매"
+   },
+   {
+    "date": "2026-12-17",
+    "time": null,
+    "title": "COLLABORATION OFFICIAL MD 순차 배송 시작"
+   }
+  ],
+  "id": "2132672547531702293",
+  "prompt": 2,
+  "published": "2026-12-15",
+  "source": "x-post",
+  "title": "RT @Withmuu_twt: [📢] RESCENE X GAUDÍ Collaboration OFFICIAL MD 온라인 판매 안내",
+  "url": "https://x.com/RESCENEofficial/status/2132672547531702293",
+  "version": "ca4e0555d2efe570",
+  "where": "리센느 공식 X"
+ },
  "yt-post:Ugkx1Ll13IBgU1niOUZzhcE7fiMEcvoG5fWn": {
   "checked": "2026-11-21",
   "events": [],
