@@ -138,7 +138,19 @@ def _headline(text: str) -> str:
 # Mnet Plus 리센느 홈 화면의 'OFFICIAL X' 칸. 공식 X 최근 글 20개가 무료로 나와요
 # (X API는 유료라서 이걸 써요). 매시간 확인하니 20개면 충분해요.
 MNET_HOME_API = f"https://artist.mnetplus.world/svc/stg/{SPACE_ID}/home/api/v1"
-X_DATASET = "6b07c2077a67615dfaa860a2"
+
+
+def _x_dataset_id(s: requests.Session) -> str:
+    """'OFFICIAL X' 칸의 목록 번호. 홈 화면을 새로 꾸미면 번호가 바뀌어서 매번 찾아 써요."""
+    r = s.get(f"{MNET_HOME_API}/pages/index", timeout=30)
+    r.raise_for_status()
+    for section in r.json().get("sections", []):
+        base = (section.get("metadata") or {}).get("base") or {}
+        if section.get("type") == "SECTION_EMBED" and base.get("type") == "X":
+            ids = _find(section, "datasetId", [])
+            if ids:
+                return ids[0]
+    raise RuntimeError("Mnet Plus 홈 화면에서 'OFFICIAL X' 칸을 찾지 못했어요")
 
 
 def _tweet_time(tweet_id: str) -> dt.datetime:
@@ -148,9 +160,10 @@ def _tweet_time(tweet_id: str) -> dt.datetime:
 
 
 def x_posts(since: dt.datetime) -> list[Post]:
-    r = requests.get(f"{MNET_HOME_API}/datasets/{X_DATASET}",
-                     params={"pageSize": 50, "startIndex": 0, "listProperties": ["DESCRIPTION", "LINK"]},
-                     headers={"User-Agent": UA}, timeout=30)
+    s = requests.Session()
+    s.headers["User-Agent"] = UA
+    r = s.get(f"{MNET_HOME_API}/datasets/{_x_dataset_id(s)}",
+              params={"pageSize": 50, "startIndex": 0, "listProperties": ["DESCRIPTION", "LINK"]}, timeout=30)
     r.raise_for_status()
     posts = []
     for it in r.json().get("items", []):
