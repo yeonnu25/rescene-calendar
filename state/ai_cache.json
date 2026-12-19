@@ -109,6 +109,18 @@
   "version": "1cf58566cbdbf27d",
   "where": "Mnet Plus 리센느 공지"
  },
+ "mnet-notice:6b265ad2140801308a09598e": {
+  "checked": "2026-12-19",
+  "events": [],
+  "id": "6b265ad2140801308a09598e",
+  "prompt": 2,
+  "published": "2026-12-19",
+  "source": "mnet-notice",
+  "title": "날 위한 이별 - 미나미 of RESCENE OUT NOW",
+  "url": "https://artist.mnetplus.world/main/stg/rescene-official/community/board/67a5c573036dc37e1e6d248c/post/6b265ad2140801308a09598e",
+  "version": "c29bc4bff9dee0cb",
+  "where": "Mnet Plus 리센느 공지"
+ },
  "x-post:2129124029231759368": {
   "checked": "2026-12-09",
   "events": [],
@@ -899,6 +911,18 @@
   "version": "9cf743c71c020b35",
   "where": "리센느 공식 X"
  },
+ "x-post:2134232305648701707": {
+  "checked": "2026-12-19",
+  "events": [],
+  "id": "2134232305648701707",
+  "prompt": 2,
+  "published": "2026-12-19",
+  "source": "x-post",
+  "title": "날 위한 이별 - 미나미 of RESCENE OUT NOW",
+  "url": "https://x.com/RESCENEofficial/status/2134232305648701707",
+  "version": "783c3612660f7540",
+  "where": "리센느 공식 X"
+ },
  "yt-post:Ugkx1Ll13IBgU1niOUZzhcE7fiMEcvoG5fWn": {
   "checked": "2026-11-21",
   "events": [],
@@ -1134,6 +1158,18 @@
   "url": "https://www.youtube.com/post/UgkxTXmDLu6fxIS9BrM_2H2_-y2mUboogtcb",
   "version": "3811675d3c1ed60d",
   "where": "유튜브 원이 개인 채널 게시물"
+ },
+ "yt-post:UgkxW4OU1ZnHdvx1ii9S2Bb2DXNH7BZdznsi": {
+  "checked": "2026-12-19",
+  "events": [],
+  "id": "UgkxW4OU1ZnHdvx1ii9S2Bb2DXNH7BZdznsi",
+  "prompt": 2,
+  "published": "2026-12-19",
+  "source": "yt-post",
+  "title": "날 위한 이별 - 미나미 of RESCENE OUT NOW",
+  "url": "https://www.youtube.com/post/UgkxW4OU1ZnHdvx1ii9S2Bb2DXNH7BZdznsi",
+  "version": "282f28c92dd781e3",
+  "where": "유튜브 RESCENE 공식 유튜브 게시물"
  },
  "yt-post:UgkxWhRAzweFv_Q05VUoLy3XhDsjUQd4JVss": {
   "checked": "2026-11-21",
