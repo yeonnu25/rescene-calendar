@@ -1351,6 +1351,24 @@
   "version": "2a66ce2a8adf24a9",
   "where": "유튜브 원이 개인 채널 게시물"
  },
+ "yt-post:UgkxkAIb8RJcS_T5A01H-wr8j_O0sY3yA2S_": {
+  "checked": "2026-12-20",
+  "events": [
+   {
+    "date": "2026-12-20",
+    "time": "18:00",
+    "title": "데뷔 1000일 기념 라이브"
+   }
+  ],
+  "id": "UgkxkAIb8RJcS_T5A01H-wr8j_O0sY3yA2S_",
+  "prompt": 2,
+  "published": "2026-12-20",
+  "source": "yt-post",
+  "title": "잠시 후 6PM(KST)",
+  "url": "https://www.youtube.com/post/UgkxkAIb8RJcS_T5A01H-wr8j_O0sY3yA2S_",
+  "version": "f9f0257086f4ae15",
+  "where": "유튜브 RESCENE 공식 유튜브 게시물"
+ },
  "yt-post:Ugkxo1wSBOM0KwLSsrdILCC2ScPDzzdnJVpw": {
   "checked": "2026-11-21",
   "events": [
