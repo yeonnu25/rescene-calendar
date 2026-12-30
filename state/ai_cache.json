@@ -1637,6 +1637,24 @@
   "version": "93dece422ec9b6ae",
   "where": "리센느 공식 X"
  },
+ "x-post:2138153154567119048": {
+  "checked": "2026-12-30",
+  "events": [
+   {
+    "date": "2026-12-30",
+    "time": "15:40",
+    "title": "재모임"
+   }
+  ],
+  "id": "2138153154567119048",
+  "prompt": 2,
+  "published": "2026-12-30",
+  "source": "x-post",
+  "title": "리마인 재모임 시간 재공지 드립니다.",
+  "url": "https://x.com/RESCENEofficial/status/2138153154567119048",
+  "version": "0c410e9eab95eca2",
+  "where": "리센느 공식 X"
+ },
  "yt-post:Ugkx1Ll13IBgU1niOUZzhcE7fiMEcvoG5fWn": {
   "checked": "2026-11-21",
   "events": [],
